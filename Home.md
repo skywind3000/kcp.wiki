@@ -10,8 +10,7 @@ KCP是一个快速可靠协议，能以比 TCP浪费10%-20%的带宽的代价，
 * [技术特性](KCP-Feature)
 * [基本使用](KCP-Basic-Usage)
 * [最佳实践](KCP-Best-Practice)
+* [集成 TCP](Integrate-With-Tcp-Server)
+* [数据加密](Network-Encryption)
+* [应用层流控](Flow-Control-for-Users)
 
-- [KCP 最佳实践](https://github.com/skywind3000/kcp/wiki/KCP-Best-Practice)
-- [同现有TCP服务器集成](https://github.com/skywind3000/kcp/wiki/Integrate-With-Tcp-Server)
-- [传输数据加密](https://github.com/skywind3000/kcp/wiki/Network-Encryption)
-- [应用层流量控制](https://github.com/skywind3000/kcp/wiki/Flow-Control-for-Users)
