@@ -15,6 +15,6 @@
 
 `connection.send(channel, data, size)`
 
-的接口，channel=0时，默认使用tcp发送，channel=1时使用kcp发送，channel=2时使用裸的udp发送。三个channel同时工作，适配不同情况。
+的接口，channel=0时，使用原有tcp发送，channel=1时使用kcp发送，channel=2时使用裸的udp发送。三个channel同时工作，适配不同情况。
 
 中国的网络情况比较特殊，会存在有些网络 UDP连接不上的情况，因此都是先连接 TCP，然后试图 UDP，UDP不通的情况下，退回 TCP也能正常游戏，一旦 TCP断开，则认为 UDP也断开了。
