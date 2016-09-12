@@ -19,7 +19,7 @@
      ....
    }
    // 设置回调函数
-   kcp->output = udp_output;
+   ikcp_setoutput(kcp, udp_output);
    ```
 
 3. 循环调用 update：
