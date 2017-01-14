@@ -26,7 +26,7 @@ After successfully using my in-game voice chat system in Fantastic Westward Jour
 
 ![](http://skywind3000.github.io/word/images/kcp/cc-main.jpg)
 
-[CC](http://cc.163.com/download) is a desktop IM application for gamers. You can create or join   **voice rooms** to chat with other games in the same room. It gets a similar audio quality as webrtc in most of time, but can do better when network gets busy in the evening.
+[CC](http://cc.163.com/download) is a desktop IM application for gamers. You can create or join   **voice rooms** to chat with other gamers in the same room. It gets a similar audio quality as webrtc in most of time, but can do better when network gets busy in the evening.
 
 
 ## Video Streaming
