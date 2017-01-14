@@ -11,7 +11,7 @@ KCP is focusing on concurrent messaging, where messages are required to deliver 
 
 [kcptun](https://github.com/xtaci/kcptun/blob/master/README.en.md) is a kcp+udp tunnel who uses KCP to speed up the transmission rate of traditional TCP applications. People far away from U.S. can use it with some proxy in their linode to watch 1080p videos from youtube, where they can only watch some 320p poor quality videos before by using TCP directly.
 
-Kcptun is a popular in China:
+Kcptun is a popular in China from last year:
 
 ![](http://skywind3000.github.io/word/images/kcp/kcptun2.jpg)
 
