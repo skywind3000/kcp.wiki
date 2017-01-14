@@ -11,16 +11,18 @@ KCP is focusing on concurrent messaging, where messages are required to deliver 
 
 [kcptun](https://github.com/xtaci/kcptun/blob/master/README.en.md) is a kcp+udp tunnel who uses KCP to speed up the transmission rate of traditional TCP applications. People far away from U.S. can use it with some proxy in their linode to watch 1080p videos from youtube, where they can only watch some 320p poor quality videos before by using TCP directly.
 
-Kcptun is a popular in China from last year:
+Kcptun is a popular in from last year:
 
 ![](http://skywind3000.github.io/word/images/kcp/kcptun2.jpg)
 
 It has more than **1 million downloads** on github, and gets **3783 stars** now. It costs lower resource but gets higher performance than final-speed.
 
 Last month, kcptun has been adopted by archlinux, see here:
+
 [https://aur.archlinux.org/packages/kcptun-bin](https://aur.archlinux.org/packages/kcptun-bin)
 
 Archlinux users are satisfied with it. Someone even port it to openwrt:
+
 https://github.com/bettermanbao/openwrt-kcptun
 
 ### Lantern
