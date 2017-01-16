@@ -33,3 +33,6 @@ And than, FEC and encryption could be implemented inside this `connection manage
 
 Since UDP is not always available in some ISP or company nat, in that case, you can still use tcp connections.
 
+## How to prevent memcpy between different layers ?
+
+The encryption layer usually need add some bytes in the packet header when encoding. and FEC layer need add some bytes in the packet header too. To avoid frequently invoking memcpy you can introduce a skbuf like data structure that allow you add bytes in the header without memcpy. So there is only one memcpy required in the whole stack (copy data to skbuf in your kcp output callback function).
