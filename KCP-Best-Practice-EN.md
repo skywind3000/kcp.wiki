@@ -41,4 +41,19 @@ The encryption layer usually need add some bytes in the packet header when encod
 
 ![](http://skywind3000.github.io/word/images/kcp/skbuf.png)
 
+There are some methods in your skbuf:
+
+```cpp
+void head_push_uint8(uint8_t x);
+void head_push_uint16(uint16_t x);
+void head_push_uint32(uint32_t x);
+uint8_t head_pop_uint8();
+uint16_t head_pop_uint16();
+uint32_t head_pop_uint32();
+...
+void tail_push_uint8(uint8_t x);
+...
+uint32_t tail_pop_uint32();
+```
+
 It allows you to add bytes in the header without memcpy. So there is only one memcpy required in the whole stack (copy data to skbuf in your kcp output callback function).
