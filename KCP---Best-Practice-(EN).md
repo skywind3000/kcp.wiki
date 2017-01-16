@@ -30,3 +30,5 @@ for simplicity, you can integrate KCP to your TCP server:
 4. server verify the conv id and knows it is the same client just login successfully from tcp.
 
 And than, FEC and encryption could be implemented inside this `connection management layer`.
+
+Since UDP is not always available in some ISP or company nat, in that case, you can still use tcp connections.
