@@ -13,6 +13,8 @@ The main idea of protocol layer is you can assemble different layers together to
 for example KCP is just ARQ layer, and you can implement your own fec layer and connect 
 them to kcp like this:
 
+![](http://skywind3000.github.io/word/images/kcp/stack.jpg)
+
 1. initialize the KCP output callback function to your FEC input api.
 2. when a packet is decoded from your FEC layer, input it to KCP by `ikcp_input()`
 
@@ -35,4 +37,8 @@ Since UDP is not always available in some ISP or company nat, in that case, you 
 
 ## How to prevent memcpy between different layers ?
 
-The encryption layer usually need add some bytes in the packet header when encoding. and FEC layer need add some bytes in the packet header too. To avoid frequently invoking memcpy you can introduce a skbuf like data structure that allow you add bytes in the header without memcpy. So there is only one memcpy required in the whole stack (copy data to skbuf in your kcp output callback function).
+The encryption layer usually need add some bytes in the packet header when encoding. and FEC layer need add some bytes in the packet header too. To avoid frequently invoking memcpy you can introduce a skbuf like data structure:
+
+![](http://skywind3000.github.io/word/images/kcp/skbuf.jpg)
+
+It allows you to add bytes in the header without memcpy. So there is only one memcpy required in the whole stack (copy data to skbuf in your kcp output callback function).
