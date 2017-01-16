@@ -20,7 +20,7 @@ In my own projects, I have implemented my own reed solomon fec algorithm and mak
 
 also, you can make your own encryption layer.
 
-## How can I integrate KCP with existent tcp server ?
+## How can I integrate KCP with existing tcp server ?
 
 for simplicity, you can integrate KCP to your TCP server:
 
