@@ -1,4 +1,4 @@
-## Does KCP supports FEC (forward error correction)
+## Does KCP support FEC (forward error correction) or encryption ?
 
 I suppose each different network layer should do different things, 
 For FEC, there are to many algorithms, such as: 
@@ -32,3 +32,4 @@ for simplicity, you can integrate KCP to your TCP server:
 And than, FEC and encryption could be implemented inside this `connection management layer`.
 
 Since UDP is not always available in some ISP or company nat, in that case, you can still use tcp connections.
+
