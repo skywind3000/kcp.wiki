@@ -15,8 +15,8 @@ them to kcp like this:
 
 ![](http://skywind3000.github.io/word/images/kcp/stack.png)
 
-1. initialize the KCP output callback function to your FEC input api.
-2. when a packet is decoded from your FEC layer, input it to KCP by `ikcp_input()`
+1. initialize the KCP output callback function to your FEC send api.
+2. when a packet is decoded from your FEC layer (fec_recv), input it to KCP by `ikcp_input()`
 
 In my own projects, I have implemented my own reed solomon fec algorithm and make it cooperative with KCP like these.
 
