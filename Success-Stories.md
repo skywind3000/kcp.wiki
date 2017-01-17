@@ -15,7 +15,7 @@ Kcptun is popular from last year:
 
 ![](http://skywind3000.github.io/word/images/kcp/kcptun2.jpg)
 
-It has more than **1 million downloads** on github, and gets **3783 stars** now. It costs lower resource but gets higher performance than final-speed.
+It has more than **1 million downloads** on github, and gets **3783 stars** now. It consumes lower resource but gets higher performance than final-speed.
 
 Last month, kcptun has been adopted by archlinux, see here:
 
