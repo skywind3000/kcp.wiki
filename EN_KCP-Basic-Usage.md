@@ -15,50 +15,57 @@ The basic usage steps of KCP:
 2. Setup the callback function:
 
    ```cpp
-   // KCP的下层协议输出函数，KCP需要发送数据时会调用它
-   // buf/len 表示缓存和长度
-   // user指针为 kcp对象创建时传入的值，用于区别多个 KCP对象
+   // The callback of KCP to send out data over concrete transport, for instance, over UDP.
+   // @param buff/len The bytes in buffer to send.
+   // @param user A user specified handler, setup by ikcp_create.
    int udp_output(const char *buf, int len, ikcpcb *kcp, void *user)
    {
      ....
    }
-   // 设置回调函数
+   // Use this callback for the KCP object.
    ikcp_setoutput(kcp, udp_output);
    ```
 
-3. 循环调用 update：
+3. Update the status of KCP:
 
    ```cpp
-   // 以一定频率调用 ikcp_update来更新 kcp状态，并且传入当前时钟（毫秒单位）
-   // 如 10ms调用一次，或用 ikcp_check确定下次调用 update的时间不必每次调用
-   ikcp_update(kcp, millisec);
+   // Every some time, such as 10ms, call this method to update the status of KCP.
+   // @param current The current clock time in milliseconds.
+   // @remark User can use ikcp_check for high performance update.
+   ikcp_update(kcp, current);
    ```
 
-4. 输入一个下层数据包：
+4. Notify KCP when received a packet from peer:
 
    ```cpp
-   // 收到一个下层数据包（比如UDP包）时需要调用：
-   ikcp_input(kcp, received_udp_packet, received_udp_size);
+   // For examle, when got a UDP packet, notify KCP.
+   // @param data The received packet.
+   // @param size The size of packet.
+   ikcp_input(kcp, data, size);
    ```
-   处理了下层协议的输出/输入后 KCP协议就可以正常工作了，使用 ikcp_send 来向
-   远端发送数据。而另一端使用 ikcp_recv(kcp, ptr, size)来接收数据。
+
+5. Done:
+
+   User can now use `ikcp_send` to send packets to peer.
+   Peer can use `ikcp_recv` to receive packets from peer.
 
 
-# 协议配置
+# Config KCP
 
-协议默认模式是一个标准的 ARQ，需要通过配置打开各项加速开关：
+The default mode of KCP is a standard ARQ, 
+user can setup the bellow options for high efficient transport:
 
-1. 工作模式：
+1. Work mode:
    ```cpp
    int ikcp_nodelay(ikcpcb *kcp, int nodelay, int interval, int resend, int nc)
    ```
 
-   > nodelay ：是否启用 nodelay模式，0不启用；1启用。
-   > interval ：协议内部工作的 interval，单位毫秒，比如 10ms或者 20ms
-   > resend ：快速重传模式，默认0关闭，可以设置2（2次ACK跨越将会直接重传）
-   > nc ：是否关闭流控，默认是0代表不关闭，1代表关闭。
-   > 普通模式：`ikcp_nodelay(kcp, 0, 40, 0, 0);
-   > 极速模式： ikcp_nodelay(kcp, 1, 10, 2, 1);
+   > nodelay: Whether enable `nodelay` mode. 0: Off; 1: On.
+   > interval: The internal interval in milliseconds, such as 10ms or 30ms.
+   > resend: Whether enable fast retransmit mode. 0: Off; 2: Retransmit when missed in 2 ACK.
+   > nc: Whether disable the flow control. 0: Enable. 1: Disable.
+   > For normal mode, like TCP: `ikcp_nodelay(kcp, 0, 40, 0, 0);`
+   > For high efficient transport: `ikcp_nodelay(kcp, 1, 10, 2, 1);`
 
 2. 最大窗口：
    ```cpp
