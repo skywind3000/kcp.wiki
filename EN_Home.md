@@ -8,7 +8,7 @@ There are only two source files, the `ikcp.h` and `ikcp.c`, so it's very easy to
 # Content
 
 * [Key Algorithm](EN_KCP-Feature)
-* [Basic Usage](KCP-Basic-Usage)
+* [Basic Usage](EN_KCP-Basic-Usage)
 * [Bast Practice](KCP-Best-Practice)
 * [Integrate with TCP Server](Cooperate-With-Tcp-Server)
 * [Encryption](Network-Encryption)
