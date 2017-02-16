@@ -1,14 +1,18 @@
-# 基本使用
+# Usage
 
-1. 创建 KCP对象：
+The basic usage steps of KCP:
+
+1. Create a KCP object handler:
 
    ```cpp
-   // 初始化 kcp对象，conv为一个表示会话编号的整数，和tcp的 conv一样，通信双
-   // 方需保证 conv相同，相互的数据包才能够被认可，user是一个给回调函数的指针
-   ikcpcb *kcp = ikcp_create(conv, user);
+   // Allocate a KCP object and initialize it.
+   // @param conv An IUINT32 number identifies the session id. 
+   // .   Same as TCP conv, both peer(sender and receiver) must use the same conv id for packet identify.
+   // @param user A user specified handler, pass-by param for callback.
+   ikcpcb *kcp = ikcp_create(conv:IUINT32, user:void*);
    ```
 
-2. 设置回调函数：
+2. Setup the callback function:
 
    ```cpp
    // KCP的下层协议输出函数，KCP需要发送数据时会调用它
