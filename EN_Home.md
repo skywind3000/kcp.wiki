@@ -9,7 +9,7 @@ There are only two source files, the `ikcp.h` and `ikcp.c`, so it's very easy to
 
 * [Key Algorithm](EN_KCP-Feature)
 * [Basic Usage](EN_KCP-Basic-Usage)
-* [Bast Practice](KCP-Best-Practice)
+* [Bast Practice](EN_KCP-Best-Practice)
 * [Integrate with TCP Server](Cooperate-With-Tcp-Server)
 * [Encryption](Network-Encryption)
 * [Application-level Flow Control](Flow-Control-for-Users)
