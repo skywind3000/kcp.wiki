@@ -1,3 +1,5 @@
-见已关闭问题的讨论记录：[https://github.com/skywind3000/kcp/issues/2](https://github.com/skywind3000/kcp/issues/2)
+# Entryption
 
-稍后再整理成文档
+Please read issue [https://github.com/skywind3000/kcp/issues/2](https://github.com/skywind3000/kcp/issues/2)
+
+Doc is coming...
