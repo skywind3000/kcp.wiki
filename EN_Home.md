@@ -13,5 +13,5 @@ There are only two source files, the `ikcp.h` and `ikcp.c`, so it's very easy to
 * [Integrate with TCP Server](EN_Cooperate-With-Tcp-Server)
 * [Encryption](EN_Network-Encryption)
 * [Application-level Congestion Control](EN_Flow-Control-for-Users)
-* [Benchmark](KCP-Benchmark)
+* [Benchmark](EN_KCP-Benchmark)
 
