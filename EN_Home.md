@@ -6,7 +6,7 @@ There are only two source files, the `ikcp.h` and `ikcp.c`, which can be easily 
 
 # Content
 
-* [Key Algorithm](EN_KCP-Feature)
+* [Algorithms](EN_KCP-Feature)
 * [Basic Usage](EN_KCP-Basic-Usage)
 * [Bast Practice](EN_KCP-Best-Practice)
 * [Integrate with TCP Server](EN_Cooperate-With-Tcp-Server)
