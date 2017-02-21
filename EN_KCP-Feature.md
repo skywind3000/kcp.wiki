@@ -8,7 +8,7 @@ When retransmission, TCP use exponential backoff(Karn/Partridge Algorithm) for c
 
 #### Retransmit All or Partial
 
-For retransmission in TCP, all the data after the lost packet will be retransmitted, while KCP only retransmit the really dropped part of segment.
+For retransmission in TCP, all the data after the lost segment will be retransmitted, while KCP only retransmit the really dropped part of segment.
 
 #### Fast Retransmission
 
