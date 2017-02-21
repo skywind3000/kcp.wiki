@@ -1,6 +1,6 @@
 # Usage
 
-A application or application-level objects can integrate KCP, for example, a UDP server or TCP server or a TCP client program. As KCP does not bind to any transport protocol, application must specifies the transport and use callback for KCP to send or receive data to or from channel.
+A application or application-level objects can integrate KCP, for example, a UDP server or TCP server or a TCP client program. As KCP does not specify any transport protocol, application must specify the transport and use callback for KCP to send or receive data to or from channel.
 
 ```
 +-------------------+
