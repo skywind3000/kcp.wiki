@@ -53,7 +53,7 @@ The basic usage for application to integrate with KCP:
 # Config KCP
 
 The default mode of KCP is a standard ARQ, 
-user can setup the bellow options to accelerate:
+user can setup the bellow options for low latency:
 
 1. Work mode
    ```cpp
