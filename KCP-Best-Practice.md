@@ -32,6 +32,4 @@ P3 = (3, 2, 1)
 
 #### 如何避免缓存积累延迟
 
-不管是 TCP/KCP，信道能力在那里放着，让你没法无限制的调用 send，请阅读：
-
-[如何避免缓存积累延迟](https://github.com/skywind3000/kcp/wiki/Flow-Control-for-Users)
+不管是 TCP/KCP，信道能力在那里放着，让你没法无限制的调用 send，请阅读：[如何避免缓存积累延迟](https://github.com/skywind3000/kcp/wiki/Flow-Control-for-Users)
