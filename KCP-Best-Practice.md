@@ -29,3 +29,9 @@ P3 = (3, 2, 1)
 
 标准顺序是每次调用了 ikcp_update后，使用 ikcp_check决定下次什么时间点再次调用 ikcp_update，而如果中途发生了 ikcp_send, ikcp_input 的话，在下一轮 interval 立马调用 ikcp_update和 ikcp_check。 使用该方法，原来在处理2000个 kcp连接且每
 个连接每10ms调用一次update，改为 check机制后，cpu从 60%降低到 15%。
+
+#### 如何避免缓存积累延迟
+
+不管是 TCP/KCP，信道能力在那里放着，让你没法无限制的调用 send，请阅读：
+
+[如何避免缓存积累延迟](https://github.com/skywind3000/kcp/wiki/Flow-Control-for-Users)
