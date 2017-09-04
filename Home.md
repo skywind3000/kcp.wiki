@@ -14,6 +14,6 @@ KCP是一个快速可靠协议，能以比 TCP浪费10%-20%的带宽的代价，
 * [最佳实践](KCP-Best-Practice)
 * [同现有 TCP服务器整合](Cooperate-With-Tcp-Server)
 * [数据加密](Network-Encryption)
-* [避免缓存积累延迟](Flow-Control-for-Users)
+* [缓存控制策略](Flow-Control-for-Users)
 * [性能评测](KCP-Benchmark)
 
