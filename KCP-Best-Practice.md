@@ -36,6 +36,4 @@ P3 = (3, 2, 1)
 
 #### 协议栈分层组装
 
-不要试图将任何加密或者 FEC相关代码实现到 KCP里面，请实现成不同协议单元并组装成你的协议栈：
-
-具体请看：[协议栈分层组装](https://github.com/skywind3000/kcp/wiki/Network-Layer)
+不要试图将任何加密或者 FEC相关代码实现到 KCP里面，请实现成不同协议单元并组装成你的协议栈，具体请看：[协议栈分层组装](https://github.com/skywind3000/kcp/wiki/Network-Layer)
