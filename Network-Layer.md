@@ -24,4 +24,4 @@ kcp 的 input, output 方法用来对接下层的 udp 收发模块。而 ikcp_se
 
 为了方便数据再协议栈中高性能的传递，你可以选择实现类似 linux skbuf 的数据结构来管理各个数据包：
 
-![](http://skywind3000.github.io/word/images/skbuf.png)
+![](http://skywind3000.github.io/word/images/kcp/skbuf.png)
