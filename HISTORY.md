@@ -89,7 +89,7 @@ It has integrated [kcp-go](https://github.com/xtaci/kcp-go) to reduce network la
 
 ### RPCX
 
-![](https://skywind3000.github.io/word/images/kcp/rpcx.png)
+![](http://skywind3000.github.io/word/images/kcp/rpcx.png?33)
 
 [RPCX](https://github.com/smallnest/rpcx) is a distributed RPC service framework based on net/rpc like alibaba Dubbo and weibo Motan. One of best performance RPC frameworks.
 
